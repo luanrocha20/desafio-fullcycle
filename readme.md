@@ -5,4 +5,4 @@ Link da imagem no Docker HUB:
 https://hub.docker.com/r/santosluan/fullcycle
 
 Comando para rodar a imagem:
-docker run seu-usuario/fullcycle
+docker run santosluan/fullcycle
